@@ -8,7 +8,7 @@ I build crypto tools: market scanners, trading research, privacy payments and So
 |---|---|
 | [lowcap-scanner](https://github.com/warfield2016/lowcap-scanner) | Screens new Solana tokens for safety, alerts on the few that pass, and measures how each alert turned out. Live dashboard and backtesting. |
 | [gem-hunter](https://github.com/warfield2016/gem-hunter) | Detects Solana token launches in real time from a gRPC stream and filters out likely scams. |
-| [funding-rate-arbitrage](https://github.com/warfield2016/funding-rate-arbitrage) | Compares funding rates across 7 perpetual futures exchanges, with fees and break-even time. [Live site](https://warfield2016.github.io/funding-rate-arbitrage/). |
+| [funding-rate-arbitrage](https://github.com/warfield2016/funding-rate-arbitrage) | Compares funding rates across 18 perpetual futures exchanges, with fees and break-even time. [Live site](https://warfield2016.github.io/funding-rate-arbitrage/). |
 | [prediction-market-calibration](https://github.com/warfield2016/prediction-market-calibration) | Checks how often Polymarket prices come true, scored with the Brier score. [Live site](https://warfield2016.github.io/prediction-market-calibration/). |
 | [polymarket-arb-bot](https://github.com/warfield2016/polymarket-arb-bot) | Prices Polymarket's 15-minute BTC and ETH markets against live Binance data. Paper trading by default. |
 
