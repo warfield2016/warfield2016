@@ -4,7 +4,7 @@ I design, build and ship software for markets: trading research tools, investor 
 
 I also manage my own portfolio of stocks and digital assets, so I build tools I need myself, and I test whether an idea works before I trust it.
 
-**Languages:** TypeScript, Python, Rust, SQL, Kotlin<br>
+**Languages:** TypeScript, Python, Rust, Solidity, SQL, Kotlin<br>
 **Backend and data:** FastAPI, Node.js, PostgreSQL, Redis, WebSocket and gRPC streams<br>
 **Apps:** React, Next.js, React Native<br>
 **Blockchain:** Solana, Zcash, zero-knowledge proofs with RISC Zero
@@ -12,6 +12,7 @@ I also manage my own portfolio of stocks and digital assets, so I build tools I 
 ## Engineering highlights
 
 - **Research that can say no.** [lowcap-scanner](https://github.com/warfield2016/lowcap-scanner) replays exit strategies over recorded prices with fees and slippage. None of 1,764 results had a 95% confidence interval above zero, and the dashboard says so.
+- **Breaking my own contract.** [polymarket-lp-vault](https://github.com/warfield2016/polymarket-lp-vault) lists the bugs I found in my first version, including one that let the operator take all the money, with a test for each.
 - **Scoring tested against history.** [marketcap-screener](https://github.com/warfield2016/marketcap-screener) is checked against 338 past investor relations engagements and 1,014 comparison companies, including the signals that failed.
 - **18 exchanges, one format.** [funding-rate-arbitrage](https://github.com/warfield2016/funding-rate-arbitrage) reads them in parallel, handles different payment schedules and shows how long a spread must last to pay back its fees.
 - **Transactions an AI agent can't sign.** [solagent-mcp](https://github.com/warfield2016/solagent-mcp) builds Solana transactions for the user's wallet to approve, never holds a key, and stops if it can't confirm a token's decimals.
@@ -39,6 +40,8 @@ Built with Next.js, TypeScript and PostgreSQL. The code is private.
 
 | Project | What it does |
 |---|---|
+| [crypto-options-study](https://github.com/warfield2016/crypto-options-study) | Tests whether crypto options are overpriced, on 80,796 trades and with trading costs included. |
+| [polymarket-lp-vault](https://github.com/warfield2016/polymarket-lp-vault) | Pools USDC in a Solidity vault and limits what the operator trading it can take. Unaudited prototype. |
 | [lowcap-scanner](https://github.com/warfield2016/lowcap-scanner) | Screens new Solana tokens for safety, alerts on the few that pass, and tracks how each alert turned out. |
 | [gem-hunter](https://github.com/warfield2016/gem-hunter) | Detects Solana token launches in real time and filters out likely scams. |
 | [kelly-position-sizing](https://github.com/warfield2016/kelly-position-sizing) | Decides how much to put into each asset with the Kelly criterion, then simulates the risk. |
@@ -60,4 +63,5 @@ Built with Next.js, TypeScript and PostgreSQL. The code is private.
 |---|---|
 | [solagent-mcp](https://github.com/warfield2016/solagent-mcp) | Lets AI agents read Solana wallets and prepare swaps and transfers for the user to sign. |
 | [godot-mwa-sdk](https://github.com/warfield2016/godot-mwa-sdk) | Connects Godot games to Solana mobile wallets on Android. Kotlin and C++. |
+| [store-audit](https://github.com/warfield2016/store-audit) | Checks a Shopify store against Google's Merchant Center rules. |
 | [prompt-eval-pipeline](https://github.com/warfield2016/prompt-eval-pipeline) | Tests AI prompts against set cases, with rule checks and a model as judge. |
