@@ -1,10 +1,21 @@
 # Warfield
 
-I build software for markets: trading research tools, investor relations software and Solana apps. I also make apps for Farcaster, including a free Spanish course.
+I design, build and ship software for markets: trading research tools, investor relations software and Solana apps. Eight products are live, including a portfolio app in the Solana dApp Store.
 
-I also manage my own portfolio of stocks and digital assets. Some of the tools here come out of that work, mainly around funding rates, arbitrage and prediction markets.
+I also manage my own portfolio of stocks and digital assets, so I build tools I need myself, and I test whether an idea works before I trust it.
 
-Mostly TypeScript, Python and Rust.
+**Languages:** TypeScript, Python, Rust, SQL, Kotlin<br>
+**Backend and data:** FastAPI, Node.js, PostgreSQL, Redis, WebSocket and gRPC streams<br>
+**Apps:** React, Next.js, React Native<br>
+**Blockchain:** Solana, Zcash, zero-knowledge proofs with RISC Zero
+
+## Engineering highlights
+
+- **Research that can say no.** [lowcap-scanner](https://github.com/warfield2016/lowcap-scanner) replays exit strategies over recorded prices with fees and slippage. None of 1,764 results had a 95% confidence interval above zero, and the dashboard says so.
+- **Scoring tested against history.** [marketcap-screener](https://github.com/warfield2016/marketcap-screener) is checked against 338 past investor relations engagements and 1,014 comparison companies, including the signals that failed.
+- **18 exchanges, one format.** [funding-rate-arbitrage](https://github.com/warfield2016/funding-rate-arbitrage) reads them in parallel, handles different payment schedules and shows how long a spread must last to pay back its fees.
+- **Transactions an AI agent can't sign.** [solagent-mcp](https://github.com/warfield2016/solagent-mcp) builds Solana transactions for the user's wallet to approve, never holds a key, and stops if it can't confirm a token's decimals.
+- **Private voting on a shared wallet.** [lez-private-multisig](https://github.com/warfield2016/lez-private-multisig) is a Rust prototype that proves enough members approved without showing who they were.
 
 ## Live products
 
@@ -34,11 +45,12 @@ Built with Next.js, TypeScript and PostgreSQL. The code is private.
 | [polymarket-arb-bot](https://github.com/warfield2016/polymarket-arb-bot) | Compares Polymarket's 15-minute BTC and ETH markets with live Binance prices. Paper trading by default. |
 | [lynch-clark-stock-scanner](https://github.com/warfield2016/lynch-clark-stock-scanner) | Screens NASDAQ stocks for growth at a fair price. |
 
-## Privacy
+## Privacy and cryptography
 
 | Project | What it does |
 |---|---|
 | [private-balance-attestation](https://github.com/warfield2016/private-balance-attestation) | Proves a balance is above a threshold without revealing the wallet, using zero-knowledge proofs. [Live site](https://lp-0005-attestation.vercel.app) |
+| [lez-private-multisig](https://github.com/warfield2016/lez-private-multisig) | A shared wallet where nobody can see which members approved. Rust prototype. [Demo](https://lez-private-multisig.vercel.app) |
 | [zec-payroll](https://github.com/warfield2016/zec-payroll) | Pays many people in shielded Zcash from one CSV file. |
 | [pyzcash](https://github.com/warfield2016/pyzcash) | Zcash addresses, payment links and wallets from Python. Alpha. |
 
@@ -46,5 +58,6 @@ Built with Next.js, TypeScript and PostgreSQL. The code is private.
 
 | Project | What it does |
 |---|---|
-| [solagent-mcp](https://github.com/warfield2016/solagent-mcp) | Gives AI agents access to Solana wallets, swaps and market data. |
-| [godot-mwa-sdk](https://github.com/warfield2016/godot-mwa-sdk) | Connects Godot games to Solana mobile wallets on Android. |
+| [solagent-mcp](https://github.com/warfield2016/solagent-mcp) | Lets AI agents read Solana wallets and prepare swaps and transfers for the user to sign. |
+| [godot-mwa-sdk](https://github.com/warfield2016/godot-mwa-sdk) | Connects Godot games to Solana mobile wallets on Android. Kotlin and C++. |
+| [prompt-eval-pipeline](https://github.com/warfield2016/prompt-eval-pipeline) | Tests AI prompts against set cases, with rule checks and a model as judge. |
