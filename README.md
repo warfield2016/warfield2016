@@ -1,6 +1,6 @@
 # Warfield
 
-I build software for markets: trading research tools, investor relations software and Solana apps.
+I build software for markets: trading research tools, investor relations software and Solana apps. I also make apps for Farcaster, including a free Spanish course.
 
 I also manage my own portfolio of stocks and digital assets. Some of the tools here come out of that work, mainly around funding rates, arbitrage and prediction markets.
 
@@ -15,6 +15,8 @@ Mostly TypeScript, Python and Rust.
 | **[Prediction Market Calibration](https://warfield2016.github.io/prediction-market-calibration/)**: how often Polymarket prices come true, tested on public trade data with the Brier score. [Code](https://github.com/warfield2016/prediction-market-calibration) | **[US Market-Cap Screener](https://marketcap-screener-web.vercel.app)**: finds US-listed companies by size and scores how much they need investor relations help. [Code](https://github.com/warfield2016/marketcap-screener) |
 | [![SEC Company Intelligence](images/sec-company-intelligence.jpg)](https://warfield2016.github.io/sec-company-intelligence/) | [![Homestead](images/homestead.jpg)](https://warfield2016.github.io/homestead/) |
 | **[SEC Company Intelligence](https://warfield2016.github.io/sec-company-intelligence/)**: 6,851 public companies, one clean record each, with a source link for every figure. [Code](https://github.com/warfield2016/sec-company-intelligence) | **[Homestead](https://warfield2016.github.io/homestead/)**: your own Farcaster node and client in three commands. [Code](https://github.com/warfield2016/homestead) |
+| [![Spanish from zero to B1](images/spanish-course.jpg)](https://spanish-zero-to-b1.vercel.app) | [![Mnemos](images/mnemos.jpg)](https://mnemos-psi.vercel.app) |
+| **[Spanish from zero to B1](https://spanish-zero-to-b1.vercel.app)**: a free course with 2,644 words, 36 grammar insights and recorded audio. Farcaster mini app and website. [Code](https://github.com/warfield2016/spanish-zero-to-b1) | **[Mnemos](https://mnemos-psi.vercel.app)**: memory for AI agents that the user owns. [Code](https://github.com/warfield2016/mnemos) |
 
 ## Investor relations CRM
 
@@ -44,6 +46,5 @@ Built with Next.js, TypeScript and PostgreSQL. The code is private.
 
 | Project | What it does |
 |---|---|
-| [mnemos](https://github.com/warfield2016/mnemos) | Memory for AI agents that the user owns. [Live site](https://mnemos-psi.vercel.app) |
 | [solagent-mcp](https://github.com/warfield2016/solagent-mcp) | Gives AI agents access to Solana wallets, swaps and market data. |
 | [godot-mwa-sdk](https://github.com/warfield2016/godot-mwa-sdk) | Connects Godot games to Solana mobile wallets on Android. |
