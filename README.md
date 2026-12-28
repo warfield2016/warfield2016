@@ -18,6 +18,15 @@ I also manage my own portfolio of stocks and digital assets, so I build tools I 
 - **Transactions an AI agent can't sign.** [solagent-mcp](https://github.com/warfield2016/solagent-mcp) builds Solana transactions for the user's wallet to approve, never holds a key, and stops if it can't confirm a token's decimals.
 - **Private voting on a shared wallet.** [lez-private-multisig](https://github.com/warfield2016/lez-private-multisig) is a Rust prototype that proves enough members approved without showing who they were.
 
+## Open source
+
+Start here if you want to use or contribute to something. All are MIT licensed.
+
+- **[homestead](https://github.com/warfield2016/homestead)**: run your own Farcaster node and client, with no API keys. Looking for people to [test it on a real server](https://github.com/warfield2016/homestead/blob/main/CONTRIBUTING.md).
+- **[solagent-mcp](https://github.com/warfield2016/solagent-mcp)**: an MCP server that lets AI agents prepare Solana transactions without holding a key.
+- **[godot-mwa-sdk](https://github.com/warfield2016/godot-mwa-sdk)**: connects Godot games on Android to Solana mobile wallets.
+- **[zec-payroll](https://github.com/warfield2016/zec-payroll)**: pays many people in shielded Zcash from one CSV file.
+
 ## Live products
 
 | [![Copilot](images/copilot.jpg)](https://seeker-copilot.warfield.ai/) | [![Funding Rate Scanner](images/funding-rates.jpg)](https://funding-rate.warfield.ai/) |
